@@ -1,0 +1,21 @@
+You: help
+Bot: 
+You can ask me:
+- hi / hello
+- how are you
+- what is ai
+- who created python
+- what is github
+- i have fever
+- bye
+You: hi
+Bot: Hello! Nice to meet you.
+You: how are you
+Bot: I'm doing great! Thanks for asking.
+You: fever
+Bot: Sorry, I don't understand that. Type 'help' to see what you can ask.
+You: i have fever
+Cough: yes
+Bot: Based on your symptoms, you may have Flu. Please consult a doctor.
+You: bye
+Bot: Thank you for chatting with me. Have a wonderful day!
